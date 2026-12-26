@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This is the old version 1 of Archivey, kept only for reference.** Archivey has been rewritten and now lives at [archivey-dev/archivey](https://github.com/archivey-dev/archivey).
+>
+> `pip install archivey` installs the new version, and the examples below don't match it. See the [current documentation](https://archivey-dev.github.io/archivey/).
+
+
 # Archivey
 
 **Archivey** is a Python library that provides a unified interface for reading various archive formats:
